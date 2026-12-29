@@ -1,0 +1,19 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>familygram</title>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<form id="login"><h1>familygram</h1><p>Только для своих</p>
+<input id="email" type="email" placeholder="Почта" required>
+<input id="pass" type="password" placeholder="Пароль" required>
+<button>Войти</button><output id="err"></output></form>
+<main id="app" hidden>
+<aside><header><b>familygram</b><button id="rename">Моё имя</button><button id="out">Выйти</button></header><nav id="chats"></nav></aside>
+<section><header><button id="back" aria-label="Назад">‹</button><b id="title"></b></header>
+<div id="msgs"></div>
+<div id="reply" hidden><span></span><button type="button" aria-label="Отменить">✕</button></div>
+<form id="send"><label title="Фото">📎<input id="file" type="file" accept="image/*" hidden></label>
+<input id="text" placeholder="Сообщение" autocomplete="off" maxlength="4000"><button aria-label="Отправить">➤</button></form>
+</section></main>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script src="config.js"></script><script src="app.js"></script></body></html>
