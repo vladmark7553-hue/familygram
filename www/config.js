@@ -1,3 +1,3 @@
-// Supabase → Project Settings → API
-const SUPABASE_URL = 'https://ВАШ-ПРОЕКТ.supabase.co';
-const SUPABASE_KEY = 'ВАШ_ANON_KEY'; // только anon/publishable, НЕ service_role
+// Supabase → Project Settings → 
+const SUPABASE_URL = 'https://mkrkvfgrjmxeusmbfzrl.supabase.co';
+const SUPABASE_KEY = 'sb_publishable_XathXnMNGH3gWcjYTLjR5w_nX9e3pVA';
